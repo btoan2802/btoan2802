@@ -31,6 +31,11 @@
 - 📫 Contact me: **BtoanDevelop@gmail.com** | Portfolio: **[ai.btoan.com](https://ai.btoan.com)**
 - ⚡ Fun fact: **Started coding in 2022 — I enjoy building AI platforms, web systems, and game servers from scratch 🚀**
 
+### 🌟 Featured Project: [Btoan AI](https://ai.btoan.com)
+
+- **[Btoan AI](https://ai.btoan.com)** (**[Btoan AI Studio](https://ai.btoan.com)**) — Multi-purpose AI Assistant, Semantic RAG Knowledge Base (Qdrant Vector DB), and Sandboxed Cloud IDE built with C# / ASP.NET Core MVC, Docker Engine API, and MassTransit + RabbitMQ.
+- **Official Links:** 🌐 Web App: **[Btoan AI](https://ai.btoan.com)** | 📥 Desktop & Mobile Clients: **[Download Btoan AI](https://ai.btoan.com/download)** | 📰 Featured on **[VnExpress Science Innovation](https://vnexpress.net/khoa-hoc-cong-nghe/cuoc-thi-sang-kien-khoa-hoc/san-pham/btoan-ai-chatbot-thong-minh-366)**
+
 ---
 
 <h3 align="center">🌐 Connect with me</h3>
