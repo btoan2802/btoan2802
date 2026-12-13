@@ -6,9 +6,9 @@
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00F5FF&center=true&vCenter=true&width=700&lines=Fresher+%2F+Junior+.NET+Fullstack+Developer;C%23+%26+ASP.NET+Core+Developer;Angular+%26+TypeScript+Developer;AI+Agent+%26+RAG+System+Builder;Software+Engineer+Intern+%40+FPT+IS" />
 </p>
 
-<h1 align="center">Hi 👋, I'm Nguyễn Bảo Toàn</h1>
+<h1 align="center">Hi 👋, I'm Nguyễn Bảo Toàn (<a href="https://btoan.com">Btoan</a>)</h1>
 
-<h3 align="center">🎓 IT Student | 💻 .NET & Angular Fullstack Developer | 🤖 AI System Builder</h3>
+<h3 align="center">💻 .NET & Angular Fullstack Developer | 🤖 AI System Builder | 🌐 <a href="https://btoan.com">btoan.com</a></h3>
 
 <p align="center">
 <img src="https://img.shields.io/badge/C%23-.NET-blueviolet?style=for-the-badge&logo=csharp"/>
@@ -28,17 +28,22 @@
 - 💼 Completed a **6-month Software Developer Internship rated "Excellent" at FPT Information System (FPT IS)**
 - 🌱 I'm focusing on **C#, .NET, ASP.NET Core Web API, Entity Framework Core, Angular, Distributed Workflows (RabbitMQ, SignalR), Vector Search (Qdrant), and Docker Sandboxing**
 - 💬 Ask me about **.NET Fullstack Development, RESTful APIs, JWT/RBAC, Angular SPA, SQL Server/MySQL, Multi-threaded Game Servers, and AI Agent Integration**
-- 📫 Contact me: **BtoanDevelop@gmail.com** | Portfolio: **[ai.btoan.com](https://ai.btoan.com)**
+- 📫 Contact me: **BtoanDevelop@gmail.com** | Portfolio & Ecosystem Hub: **[Btoan (btoan.com)](https://btoan.com)** | AI Platform: **[Btoan AI (ai.btoan.com)](https://ai.btoan.com)**
 - ⚡ Fun fact: **Started coding in 2022 — I enjoy building AI platforms, web systems, and game servers from scratch 🚀**
 
-### 🌟 Featured Project: [Btoan AI](https://ai.btoan.com)
+### 🌟 Featured Ecosystem: [Btoan](https://btoan.com) & [Btoan AI](https://ai.btoan.com)
 
 - **[Btoan AI](https://ai.btoan.com)** (**[Btoan AI Studio](https://ai.btoan.com)**) — Multi-purpose AI Assistant, Semantic RAG Knowledge Base (Qdrant Vector DB), and Sandboxed Cloud IDE built with C# / ASP.NET Core MVC, Docker Engine API, and MassTransit + RabbitMQ.
-- **Official Links:** 🌐 Web App: **[Btoan AI](https://ai.btoan.com)** | 📥 Desktop & Mobile Clients: **[Download Btoan AI](https://ai.btoan.com/download)** | 📰 Featured on **[VnExpress Science Innovation](https://vnexpress.net/khoa-hoc-cong-nghe/cuoc-thi-sang-kien-khoa-hoc/san-pham/btoan-ai-chatbot-thong-minh-366)**
+- **Official Links:** 🌐 Personal Website & Hub: **[Btoan (btoan.com)](https://btoan.com)** | 🤖 AI Web App: **[Btoan AI](https://ai.btoan.com)** | 📥 Desktop & Mobile Clients: **[Download Btoan AI](https://ai.btoan.com/download)** | 📰 Featured on **[VnExpress Science Innovation](https://vnexpress.net/khoa-hoc-cong-nghe/cuoc-thi-sang-kien-khoa-hoc/san-pham/btoan-ai-chatbot-thong-minh-366)**
 
 ---
 
 <h3 align="center">🌐 Connect with me</h3>
+
+<p align="center">
+<a href="https://btoan.com"><img src="https://img.shields.io/badge/Portfolio-btoan.com-00F5FF?style=for-the-badge&logo=googlechrome&logoColor=0f2027"/></a>
+<a href="https://ai.btoan.com"><img src="https://img.shields.io/badge/Btoan_AI-ai.btoan.com-512BD4?style=for-the-badge&logo=openai&logoColor=white"/></a>
+</p>
 
 <p align="center">
 <a href="https://github.com/btoan2802"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" height="30" width="40"/></a>
